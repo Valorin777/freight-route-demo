@@ -22,7 +22,11 @@
     <section class="hero" aria-labelledby="page-title">
       <video id="hero-film" class="hero-film" poster="./assets/hero.webp" data-desktop="./assets/hero.mp4" data-mobile="./assets/hero-mobile.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
       <div class="wrap hero-content">
-        <h1 id="page-title">Доставка<br>начинается<br>с маршрута.</h1>
+        <h1 id="page-title">
+          <span>Доставка</span>
+          <span>начинается</span>
+          <span>с маршрута.</span>
+        </h1>
         <p>Укажите откуда, куда и какой груз нужно перевезти.</p>
         <a class="action hero-action" href="#calculator">Перейти к расчёту<span aria-hidden="true">↘</span></a>
       </div>
@@ -42,6 +46,7 @@
 
       <section id="calc-success" class="form-state success" tabindex="-1" aria-labelledby="success-title" hidden>
         <div class="success-heading"><span class="success-mark" aria-hidden="true">✓</span><h3 id="success-title">Данные для расчёта готовы</h3></div>
+        <div class="route-signal" aria-hidden="true"><i></i></div>
         <dl class="summary">
           <div class="summary-item"><dt>Маршрут</dt><dd id="summary-route"></dd></div>
           <div class="summary-item"><dt>Груз</dt><dd id="summary-cargo"></dd></div>
